@@ -165,7 +165,59 @@ nav a:hover {
 .btn.primary:hover {
   background: var(--green-900);
 }
+/* ---------- Sections & cards (reused by Research, Projects, Games) ---------- */
+.section {
+  padding: 56px 0;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 70px;
+}
 
+.section h2 {
+  font-size: 1.8rem;
+  margin: 0 0 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.card h3 {
+  margin: 4px 0 10px;
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.card-meta {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent) !important;
+}
+
+.note {
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.questions-title {
+  margin: 40px 0 12px;
+}
+
+.questions li {
+  margin-bottom: 10px;
+}
 /* ---------- Phones ---------- */
 @media (max-width: 760px) {
   .profile,
